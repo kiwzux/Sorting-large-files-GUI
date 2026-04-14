@@ -1,6 +1,6 @@
 # External Sort Project
 
-External merge-sort implementation for 1 GB+ CSV files, with Python and C++ backends and a Tkinter GUI.
+External merge-sort implementation for 1 GB+ CSV n  BIN files, with Python and C++ backends and a Tkinter GUI.
 
 ---
 
@@ -8,7 +8,8 @@ External merge-sort implementation for 1 GB+ CSV files, with Python and C++ back
 
 ```
 external_sort_project/
-├── generate_data.py      # Module 1 — CSV data generator (>1 GB)
+├── external_sort_bin.py      # Module 1a — BIN data generator (>1 GB)
+├── generate_data.py      # Module 1b — CSV data generator (>1 GB)
 ├── external_sort.py      # Module 2a — Python external sort
 ├── external_sort.cpp     # Module 2b — C++ external sort
 ├── external_sort_cpp     # Compiled C++ binary (after `make build`)
@@ -36,13 +37,13 @@ external_sort_project/
 make build
 
 # 2. Generate 1.1 GB test file
-make generate        # → data.csv
+make generate        # data.csv
 
 # 3. Sort with Python backend
-make sort-py         # → sorted.txt
+make sort-py         # sorted.txt
 
 # 4. Sort with C++ backend
-make sort-cpp        # → sorted_cpp.txt
+make sort-cpp        # sorted_cpp.txt
 
 # 5. Launch GUI
 make gui
@@ -104,10 +105,10 @@ python3 gui.py
 ```
 
 Features:
-- **① Generate** — create `data.csv` with configurable size
-- **② Select File** — browse for any CSV input / output path
-- **③ Sort Options** — choose backend (Python / C++), sort column, ascending/descending
-- **④ Verify** — preview first/last N lines, check sort correctness row-by-row
+- **1. Generate** — create `data.csv` with configurable size
+- **2. Select File** — browse for any CSV input / output path
+- **3. Sort Options** — choose backend (Python / C++), sort column, ascending/descending
+- **4. Verify** — preview first/last N lines, check sort correctness row-by-row
 
 The GUI runs sort operations in background threads so the interface stays responsive.
 

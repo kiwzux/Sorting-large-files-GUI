@@ -30,27 +30,6 @@ external_sort_project/
 
 ---
 
-## Quick start
-
-```bash
-# 1. Build C++ binary
-make build
-
-# 2. Generate 1.1 GB test file
-make generate        # data.csv
-
-# 3. Sort with Python backend
-make sort-py         # sorted.txt
-
-# 4. Sort with C++ backend
-make sort-cpp        # sorted_cpp.txt
-
-# 5. Launch GUI
-make gui
-
-# 6. Run smoke tests (small file)
-make test
-```
 
 ---
 

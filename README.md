@@ -56,7 +56,7 @@ make test
 
 ## Module 1 — generate_data.py
 
-Generates a CSV file with comma-separated columns:
+Generates a CSV/BIN files with comma-separated columns:
 
 ```
 id, name, age, score, city, value
@@ -64,7 +64,7 @@ id, name, age, score, city, value
 
 ```bash
 python3 generate_data.py [output_file] [size_gb]
-# Default: data.csv  1.1 GB
+# Default: data.csv 1.1 GB; data.bin 1.0 GB
 ```
 
 ---
@@ -105,8 +105,8 @@ python3 gui.py
 ```
 
 Features:
-- **1. Generate** — create `data.csv` with configurable size
-- **2. Select File** — browse for any CSV input / output path
+- **1. Generate** — create `data` with configurable size
+- **2. Select File** — browse for any CSV/BIN input / output path
 - **3. Sort Options** — choose backend (Python / C++), sort column, ascending/descending
 - **4. Verify** — preview first/last N lines, check sort correctness row-by-row
 

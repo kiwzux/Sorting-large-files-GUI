@@ -1,4 +1,4 @@
-# External Sort Project
+# External Sort Lab 5
 
 External merge-sort implementation for 1 GB+ CSV n  BIN files, with Python and C++ backends and a Tkinter GUI.
 
